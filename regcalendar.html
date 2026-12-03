@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <header>
+    <img src="Lavendar (7).png" alt="logo" class="logo">
+    <h1>Lavendar</h1>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lavendar</title>
+<link href="regcalendar.css" rel="stylesheet">
+</head>
+<head>
+<body>
+    
+     </div>
+
+    <nav>
+        <a href="#" class="active">My Calendar</a>
+        <a href="regevent.html">Events</a>
+        <a href="login.html">Login</a>
+    </nav>
+</header>
+
+<main class="calendar-layout">
+    <aside class="today">
+        <h2>Today 10/27</h2>
+        <p>9AM: Biology</p>
+        <p>11:45AM: Dawah Mtg</p>
+        <p>12PM: Project Mtg</p>
+        <p>2PM: Physics</p>
+        <p>5PM: Karaoke Night</p>
+    </aside>
+
+    <section>
+        <div class="month">
+            <h2>December</h2>
+        </div>
+
+        <div class="calendar">
+          <div class="calendar">
+    <table>
+        <thead>
+            <tr>
+                <th>Sunday</th>
+                <th>Monday</th>
+                <th>Tuesday</th>
+                <th>Wednesday</th>
+                <th>Thursday</th>
+                <th>Friday</th>
+                <th>Saturday</th>
+            </tr>
+        </thead>
+
+               <tbody>
+    <tr>
+        <td class="muted">29</td>
+        <td class="muted">30</td>
+        <td>1</td>
+        <td>2</td>
+        <td>3</td>
+        <td>4</td>
+        <td>5</td>
+    </tr>
+
+    <tr>
+        <td>6</td>
+        <td>7</td>
+        <td>8</td>
+        <td>9</td>
+        <td>10</td>
+        <td>11</td>
+        <td>12</td>
+    </tr>
+
+    <tr>
+        <td>13</td>
+        <td>14</td>
+        <td>15</td>
+        <td>16</td>
+        <td>17</td>
+        <td>18</td>
+        <td>19</td>
+    </tr>
+
+    <tr>
+        <td>20</td>
+        <td>21</td>
+        <td>22</td>
+        <td>23</td>
+        <td>24</td>
+        <td>25</td>
+        <td>26</td>
+    </tr>
+
+    <tr>
+        <td>27</td>
+        <td>28</td>
+        <td>29</td>
+        <td>30</td>
+        <td>31</td>
+        <td class="muted">1</td>
+        <td class="muted">2</td>
+    </tr>
+</tbody>
+            </table>
+        </div>
+    </section>
+
+</main>
+
+
+<div id="eventPopup" class="event-popup" hidden>
+
+    <div class="event-window">
+
+        <button class="close-button" onclick="closeEvent()">
+            &times;
+        </button>
+
+        <img src="dawah-meeting.png"
+             alt="Dawah Meeting"
+             class="event-picture">
+
+        <p>
+            <strong>DATE AND TIME</strong>
+            OCT 27 11:45AM - 12:45PM
+        </p>
+
+        <p>
+            <strong>LOCATION</strong>
+            CAMPUS CENTER ROOM-230
+        </p>
+
+        <h3>DESCRIPTION</h3>
+
+        <p>
+            Ever wondered how the different Qira'at of the Qur'an
+            point to its miraculous nature? Join NJIT MSA for a
+            Dawah Meeting to learn more about the Qur'an's
+            authentic recitations.
+        </p>
+
+        <p>
+            <strong>HOST</strong>
+            MUSLIM STUDENT ASSOCIATION
+        </p>
+
+    </div>
+
+</div>
+
+
+<script src="calendar.js"></script>
+
+</body>
+</html>

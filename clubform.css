@@ -1,0 +1,77 @@
+{
+    box-sizing:border-box ;
+}
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #faf3f0;
+    color: #7045ff ;
+}
+header, nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 0 25px;
+    border-bottom: 4px solid #7045ff;
+}
+.logo {
+    width: 240px;
+    height: auto;
+    display: block;
+    margin: 0;
+    object-fit: contain;
+}
+.logo img {
+    width: 120px;
+    height: 76px;
+    object-fit: cover;
+}
+.logo h1 {
+    font-size: 58px;
+    color: #7045ff;
+    margin: 0;
+    font-weight: bold;
+}
+header h1 {
+    font-size: 80px;
+    color: #7045ff;
+    margin: 0 auto 0 16px;
+    font-weight: bold;
+    : left;
+}
+nav a {
+    color: #7045ff;
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: bold;
+    margin-left: 35px;
+    padding: 10px 5px;
+}
+nav a:hover,
+nav a.active {
+    border-bottom: 4px solid #7045ff;
+}
+
+ section
+ {
+    color:white;
+    border: #bb99ff;
+    background-color: #bb99ff;
+    border-radius: 14px;
+    align-content: right;
+    margin: 400px;
+    padding: 0px;
+    display: right;
+    flex-direction: inline;
+    text-align: left;
+    justify-content: center;
+   
+ .Add-New-Event {
+    display: grid;
+    grid-template-columns: 270px;
+    gap: 20px;
+    padding : 40px;
+    text-align: center ;
+
+ }

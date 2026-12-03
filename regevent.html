@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <header>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="regevent.css" rel="stylesheet">
+   <img src="Lavendar (7).png" alt="logo" class="logo">
+
+   <h1>Lavendar</h1>
+
+   <nav>
+        <a href="regcalendar.html">My Calendar</a>
+        <a href="#" class="active">Events</a>
+        <a href="login.html">Login</a>
+    </nav>
+</header>
+
+</head>
+
+<body> 
+ <section>
+<h2>Find Events</h2> <br>
+<label>Organization</label> <br>
+  <select id="Organization" onchange="showDiv(this)">
+   <option value="0">SOMA</option>
+   <option value="1">Knit & Crochet</option>
+   <option value="2">Dice & Decks</option>
+</select> <br> 
+
+
+<div id="hidden_div1" style="display:none;">
+  <input type="radio" name="SOMA"> Karaoke Night <br>
+  <input type="radio" name="SOMA"> Jam Night <br>
+  <input type="radio" name="SOMA"> Instrument Swap <br>
+</div>
+<div id="hidden_div2" style="display:none;">
+  <input type="radio" name="Knit"> Crochet At Day <br>
+  <input type="radio" name="Knit"> Knit At Night <br>
+  <input type="radio" name="Knit"> Competition Day <br>
+</div>
+<div id="hidden_div3" style="display:none;">
+  <input type="radio" name="Dice"> TTRPG Night <br>
+  <input type="radio" name="Dice"> Card Night <br>
+  <input type="radio" name="Dice"> Game Swap <br> 
+</div>
+</section>
+
+  <script src="regevent.js"></script>
+</body> 
